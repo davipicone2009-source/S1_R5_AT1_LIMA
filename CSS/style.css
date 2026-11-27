@@ -1,0 +1,493 @@
+
+/* 1. CONFIGURAÇÕES GERAIS */
+
+* {
+    /* 1. CONFIGURAÇÕES */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #263445;
+}
+
+/* 2. CABEÇALHO E NAVEGAÇÃO */
+
+.cabecalho {
+    background-color: #ffffff;
+    color: #1e293b;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 6%;
+    gap: 25px;
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+/* Logo */
+.logo h2 {
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: #102b4e;
+    white-space: nowrap;
+}
+
+/* Menu de navegação */
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 35px;
+}
+
+nav a {
+    color: #475569;
+    text-decoration: none;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+nav a:hover {
+    color: #3678e5;
+}
+
+/* Área dos botões */
+.acoes-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Telefone */
+.telefone {
+    color: #24518b;
+    background-color: #e8f0fc;
+    text-decoration: none;
+
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* Botão solicitar proposta */
+.botao-proposta {
+    background-color: #3678e5;
+    color: white;
+    text-decoration: none;
+
+    padding: 11px 15px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.botao-proposta:hover {
+    background-color: #245fc0;
+}
+
+/* Ícone de perfil */
+.perfil {
+    background-color: #3678e5;
+    color: white;
+    text-decoration: none;
+
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 3. APRESENTAÇÃO */
+
+.apresentacao {
+    text-align: center;
+    padding: 65px 20px 40px;
+}
+
+/* Pequeno subtítulo */
+.subtitulo {
+    color: #3678e5;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Título principal */
+.apresentacao h1 {
+    font-size: 38px;
+    color: #102b4e;
+    margin: 15px 0;
+}
+
+/* Descrição */
+.apresentacao p {
+    font-size: 16px;
+    color: #64748b;
+
+    max-width: 650px;
+    margin: 0 auto;
+
+    line-height: 1.7;
+}
+
+/* 4. FORMULÁRIO DE CONTATO */
+
+.formulario {
+    max-width: 750px;
+
+    margin: 0 auto 65px;
+    padding: 35px;
+
+    background-color: #ffffff;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Legenda do formulário */
+.formulario legend {
+    font-size: 22px;
+    font-weight: bold;
+    color: #102b4e;
+
+    padding: 0 10px;
+}
+
+/* Organização dos campos */
+.formulario fieldset {
+    border: none;
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Cada campo */
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+/* Rótulos */
+.formulario label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #263445;
+}
+
+/* Campos de entrada */
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;
+
+    padding: 13px;
+
+    border: 1px solid #d5deea;
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: #263445;
+    background-color: #ffffff;
+
+    outline: none;
+}
+
+/* Aparência do placeholder */
+.formulario input::placeholder,
+.formulario textarea::placeholder {
+    color: #94a3b8;
+}
+
+/* Efeito ao selecionar um campo */
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+    border-color: #3678e5;
+
+    box-shadow: 0 0 0 3px rgba(54, 120, 229, 0.12);
+}
+
+/* Organização de E-mail e Telefone */
+.linha-campos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Área de mensagem */
+.formulario textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Informação de caracteres */
+.formulario small {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* Fazendo o botão de envio */
+.formulario button {
+    width: 100%;
+
+    padding: 15px;
+    margin-top: 25px;
+
+    background-color: #3678e5;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.formulario button:hover {
+    background-color: #245fc0;
+}
+
+
+/* 5. CANAIS DE ATENDIMENTO */
+
+.canais-atendimento {
+    max-width: 1100px;
+
+    margin: 0 auto 45px;
+    padding: 0 20px;
+}
+
+/* Os título dos cartões */
+.canais-atendimento h2 {
+    text-align: center;
+
+    font-size: 14px;
+    color: #64748b;
+
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+/* Organização dos cartões */
+.cartoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Cartão individual */
+.cartao {
+    background-color: #ffffff;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+
+    padding: 25px 18px;
+
+    text-align: center;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.03);
+}
+
+/* Ícones dos cartões */
+.cartao .icone {
+    background-color: #e8f0fc;
+    color: #2463a6;
+
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0 auto 15px;
+
+    font-size: 19px;
+}
+
+/* Títulos dos cartões */
+.cartao h3 {
+    color: #102b4e;
+    font-size: 16px;
+
+    margin-bottom: 10px;
+}
+
+/* Aqui é a descrição dos cartões */
+.cartao p {
+    color: #64748b;
+    font-size: 13px;
+
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+/* Links e horários */
+.cartao a,
+.cartao span {
+    color: #2463a6;
+    font-size: 13px;
+    text-decoration: none;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* 6. ENDEREÇO DA EMPRESA */
+
+.endereco-empresa {
+    max-width: 1100px;
+
+    margin: 0 auto 65px;
+    padding: 22px 25px;
+
+    background-color: #eaf1ff;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+}
+
+/* Informações do endereço */
+.endereco-texto h3 {
+    color: #102b4e;
+    font-size: 15px;
+
+    margin-bottom: 7px;
+}
+
+.endereco-texto p {
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* Plantão operacional */
+.plantao {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.plantao p {
+    color: #263445;
+    font-size: 12px;
+}
+
+/* Ponto azul */
+.ponto {
+    width: 9px;
+    height: 9px;
+
+    background-color: #3678e5;
+    border-radius: 50%;
+
+    flex-shrink: 0;
+}
+
+
+/*7. RODAPÉ */
+
+.rodape {
+    background-color: #102b4e;
+    color: #ffffff;
+
+    padding: 45px 8% 20px;
+}
+
+/* Organização das colunas */
+.rodape-conteudo {
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.5fr;
+
+    gap: 45px;
+}
+
+/* Títulos das colunas */
+.rodape-coluna h3 {
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+/* Textos */
+.rodape-coluna p {
+    color: #d1dbe8;
+    font-size: 13px;
+
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+/* Lista de links */
+.rodape-coluna ul {
+    list-style: none;
+}
+
+.rodape-coluna li {
+    margin-bottom: 10px;
+}
+
+.rodape-coluna a {
+    color: #d1dbe8;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.rodape-coluna a:hover {
+    color: #80b9f5;
+}
+
+/* Direitos autorais */
+.direitos {
+    max-width: 1100px;
+
+    border-top: 1px solid #405773;
+
+    margin: 30px auto 0;
+    padding-top: 20px;
+
+    text-align: center;
+
+    font-size: 12px;
+    color: #d1dbe8;
+}
+
+nav ul li:last-child a {
+    background-color: #3678e5;
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 6px;
+}
+
+nav ul li:last-child a:hover {
+    background-color: #245fc0;
+    color: #ffffff;
+}

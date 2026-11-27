@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <title>Conecta Serviços | Contato</title>
+
+    <link rel="stylesheet" href="/CSS/style.css">
+</head>
+
+<body>
+    <!-- CABEÇALHO -->
+
+    <header class="cabecalho">
+
+        <!-- Logo -->
+        <div class="logo">
+            <h2>CONECTA <span>SERVIÇOS</span></h2>
+        </div>
+
+        <!-- Menu de navegação -->
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <!-- Ações do cabeçalho -->
+        <div class="acoes-cabecalho">
+
+            <a href="tel:1934567890" class="telefone">
+                ☎ (19) 3456-7890
+            </a>
+
+            <a href="#contato" class="botao-proposta">
+                Solicitar Proposta
+            </a>
+
+            <!-- Ícone de usuário -->
+            <a href="#contato" class="perfil" aria-label="Área do cliente">
+                <i class="fa-solid fa-user"></i>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- 2. CONTEÚDO PRINCIPAL-->
+
+    <main>
+
+        <!-- Apresentação -->
+        <section id="inicio" class="apresentacao">
+
+            <span class="subtitulo">CONECTA SERVIÇOS</span>
+
+            <h1>Entre em contato</h1>
+
+            <p>
+                Estamos prontos para atender você.
+                Preencha o formulário abaixo para solicitar informações sobre nossos serviços,
+                orçamentos personalizados ou falar com nosso suporte especializado.
+            </p>
+
+        </section>
+
+
+        <!-- 3. FORMULÁRIO DE CONTATO -->
+
+        <section id="contato" class="formulario">
+
+            <form>
+
+                <fieldset>
+
+                    <!-- Nome completo -->
+                    <div class="campo">
+                        <label for="nome">Nome completo:</label>
+
+                        <input
+                            type="text"
+                            id="nome"
+                            name="nome"
+                            placeholder="Digite seu nome completo"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- E-mail e telefone -->
+                    <div class="linha-campos">
+
+                        <div class="campo">
+
+                            <label for="email">E-mail:</label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="exemplo@email.com"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="campo">
+
+                            <label for="telefone">Telefone:</label>
+
+                            <input
+                                type="tel"
+                                id="telefone"
+                                name="telefone"
+                                placeholder="(00) 00000-0000"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Seleção do assunto -->
+                    <div class="campo">
+
+                        <label for="assunto">Selecione o assunto:</label>
+
+                        <select id="assunto" name="assunto" required>
+
+                            <option value="" disabled selected>
+                                Escolha uma opção
+                            </option>
+
+                            <option value="servicos">
+                                Informações sobre serviços
+                            </option>
+
+                            <option value="orcamento">
+                                Orçamento
+                            </option>
+
+                            <option value="suporte">
+                                Suporte
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Mensagem -->
+                    <div class="campo">
+
+                        <label for="mensagem">Mensagem:</label>
+
+                        <textarea
+                            id="mensagem"
+                            name="mensagem"
+                            placeholder="Descreva brevemente como podemos ajudar você..."
+                            rows="5"
+                            minlength="10"
+                            maxlength="500"
+                            required
+                        ></textarea>
+
+                        <small>Máximo de 500 caracteres</small>
+
+                    </div>
+
+                </fieldset>
+
+
+                <!-- Botão de envio -->
+                <button type="submit">
+                    Enviar mensagem
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- 4. CANAIS DE ATENDIMENTO -->
+
+        <section id="servicos" class="canais-atendimento">
+
+            <h2>CANAIS DIRETOS</h2>
+
+            <div class="cartoes">
+
+                <!-- Atendimento rápido -->
+                <div class="cartao">
+
+                    <div class="icone">☎</div>
+
+                    <h3>Atendimento Rápido</h3>
+
+                    <p>
+                        Linha direta e suporte pelo WhatsApp corporativo.
+                    </p>
+
+                    <a href="tel:08001234567">
+                        0800 123 4567
+                    </a>
+
+                </div>
+
+
+                <!-- E-mail corporativo -->
+                <div class="cartao">
+
+                    <div class="icone">@</div>
+
+                    <h3>E-mail Corporativo</h3>
+
+                    <p>
+                        Envio de dúvidas, orçamentos e solicitações.
+                    </p>
+
+                    <a href="mailto:contato@conectaservicos.com.br">
+                        contato@conectaservicos.com.br
+                    </a>
+
+                </div>
+
+
+                <!-- Horário de funcionamento -->
+                <div class="cartao">
+
+                    <div class="icone">◷</div>
+
+                    <h3>Horário de Funcionamento</h3>
+
+                    <p>
+                        Equipe operacional e suporte comercial.
+                    </p>
+
+                    <span>
+                        Segunda a Sexta, das 08h às 18h
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 5. ENDEREÇO DA EMPRESA -->
+
+        <section id="sobre" class="endereco-empresa">
+
+            <div class="endereco-texto">
+
+                <h3>Sede Administrativa & Centro Operacional</h3>
+
+                <p>
+                    Avenida Paulista, 1000 - Bela Vista,
+                    São Paulo - SP
+                </p>
+
+            </div>
+
+
+            <div class="plantao">
+
+                <span class="ponto"></span>
+
+                <p>
+                    Plantão operacional 24/7 para clientes em contrato
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- 6. RODAPÉ-->
+
+    <footer class="rodape">
+
+        <div class="rodape-conteudo">
+
+            <!-- Informações da empresa -->
+            <div class="rodape-coluna">
+
+                <h3>CONECTA SERVIÇOS</h3>
+
+                <p>
+                    Soluções corporativas completas em terceirização,
+                    facilities e gestão operacional integrada com alto padrão de confiabilidade e
+                    eficiência.
+                </p>
+
+            </div>
+
+
+            <!-- Links rápidos -->
+            <div class="rodape-coluna">
+
+                <h3>Links rápidos</h3>
+
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#servicos">Serviços Especializados</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#atendimento">Central de Atendimento</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Contato -->
+            <div class="rodape-coluna">
+
+                <h3>Entre em contato</h3>
+
+                <p>
+                  Av. Paulista, 1000 - Bela Vista
+                </p>
+
+                <p>
+                  São Paulo - SP, 01310-100
+                </p>
+
+                <p>
+                    (19) 3456-7890
+                </p>
+
+                <p>
+                    contato@conectaservicos.com.br
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
